@@ -1,0 +1,5 @@
+{
+  "description": "The component a file holds must satisfy the schema.",
+  "markdown": "---\nid: acme/a\ntype: domain_knowledge\n---\n\nThe warehouse is Postgres.\n",
+  "valid": false
+}

@@ -1,0 +1,5 @@
+{
+  "description": "A file without a header is not a component.",
+  "markdown": "The warehouse is Postgres.\n",
+  "valid": false
+}

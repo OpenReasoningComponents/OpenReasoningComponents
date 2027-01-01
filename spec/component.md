@@ -415,6 +415,12 @@ against the schema directly.
 
 ---
 
+## Markdown Form
+
+A component can also be stored as a Markdown file, with its fields in a YAML header and its statement as the body. See [markdown.md](./markdown.md).
+
+---
+
 ## Usage
 
 Components are designed to be composed into LLM reasoning prompts. A system retrieves relevant components and presents their statements as grounded context for inference.

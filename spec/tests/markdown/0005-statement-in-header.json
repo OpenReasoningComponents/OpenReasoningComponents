@@ -1,0 +1,13 @@
+{
+  "description": "If the header repeats the statement, the body is the one that counts.",
+  "markdown": "---\nid: acme/a\ntype: domain_knowledge\nscope:\n  source: wiki\nstatement: The warehouse is MySQL.\n---\n\nThe warehouse is Postgres.\n",
+  "component": {
+    "id": "acme/a",
+    "type": "domain_knowledge",
+    "scope": {
+      "source": "wiki"
+    },
+    "statement": "The warehouse is Postgres."
+  },
+  "valid": true
+}

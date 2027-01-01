@@ -1,0 +1,13 @@
+{
+  "description": "Only the first closing delimiter ends the header. Later ones belong to the statement.",
+  "markdown": "---\nid: acme/a\ntype: domain_knowledge\nscope:\n  source: wiki\n---\n\nFirst part.\n\n---\n\nSecond part.\n",
+  "component": {
+    "id": "acme/a",
+    "type": "domain_knowledge",
+    "scope": {
+      "source": "wiki"
+    },
+    "statement": "First part.\n\n---\n\nSecond part."
+  },
+  "valid": true
+}

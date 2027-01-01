@@ -1,0 +1,33 @@
+{
+  "description": "Nested fields keep their values, and a quoted timestamp stays a string.",
+  "markdown": "---\nid: intelligible/churn_discount_threshold\ntype: threshold_rule\nscope:\n  source: customer_churn\nrelations:\n- type: depends_on\n  target_id: intelligible/customers_discount\nstructure:\n  feature: discount\n  threshold: 0.2\n  direction: above\nevidence:\n  odds_ratio: 1.7\n  sample_size: 4821\nprovenance:\n  derivation: churn_discount_threshold\n  derivation_version: a3f8c9e21d40b7f6\n  timestamp: '2026-03-15T10:00:00Z'\n---\n\nCustomers receiving discounts above 20% churn substantially more often.\n",
+  "component": {
+    "id": "intelligible/churn_discount_threshold",
+    "type": "threshold_rule",
+    "scope": {
+      "source": "customer_churn"
+    },
+    "statement": "Customers receiving discounts above 20% churn substantially more often.",
+    "relations": [
+      {
+        "type": "depends_on",
+        "target_id": "intelligible/customers_discount"
+      }
+    ],
+    "structure": {
+      "feature": "discount",
+      "threshold": 0.2,
+      "direction": "above"
+    },
+    "evidence": {
+      "odds_ratio": 1.7,
+      "sample_size": 4821
+    },
+    "provenance": {
+      "derivation": "churn_discount_threshold",
+      "derivation_version": "a3f8c9e21d40b7f6",
+      "timestamp": "2026-03-15T10:00:00Z"
+    }
+  },
+  "valid": true
+}

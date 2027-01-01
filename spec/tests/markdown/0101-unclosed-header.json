@@ -1,0 +1,5 @@
+{
+  "description": "A header that is never closed is invalid.",
+  "markdown": "---\nid: acme/a\ntype: domain_knowledge\nscope:\n  source: wiki\n\nThe warehouse is Postgres.\n",
+  "valid": false
+}

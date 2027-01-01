@@ -119,7 +119,9 @@ python examples/eval.py --dataset iris --judge
 
 See [spec/component.md](spec/component.md), backed by a machine-readable
 [JSON Schema](spec/component.schema.json) and a fixture-based
-[conformance suite](spec/tests/) (`pytest spec/tests/`).
+[conformance suite](spec/tests/) (`pip install pytest jsonschema pyyaml`, then
+`pytest spec/tests/`). Components can also be stored as
+[Markdown files](spec/markdown.md).
 
 Or skip straight to the checked-in [examples/components.json](examples/components.json) to see the format used in an example.
 

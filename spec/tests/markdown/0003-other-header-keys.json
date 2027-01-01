@@ -1,0 +1,13 @@
+{
+  "description": "Header keys that are not component fields are accepted and are not part of the component.",
+  "markdown": "---\nid: acme/a\ntype: domain_knowledge\nscope:\n  source: wiki\ntitle: Warehouse\ncreated_at: '2026-09-16T10:00:00Z'\n---\n\nThe warehouse is Postgres.\n",
+  "component": {
+    "id": "acme/a",
+    "type": "domain_knowledge",
+    "scope": {
+      "source": "wiki"
+    },
+    "statement": "The warehouse is Postgres."
+  },
+  "valid": true
+}

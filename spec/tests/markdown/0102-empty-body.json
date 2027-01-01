@@ -1,0 +1,5 @@
+{
+  "description": "A component needs a statement, so the body can't be empty.",
+  "markdown": "---\nid: acme/a\ntype: domain_knowledge\nscope:\n  source: wiki\n---\n\n",
+  "valid": false
+}
